@@ -1,0 +1,26 @@
+{
+  "timeZone": "Europe/Budapest",
+  "dependencies": {},
+  "exceptionLogging": "STACKDRIVER",
+  "runtimeVersion": "V8",
+  "oauthScopes": [
+    "https://www.googleapis.com/auth/calendar",
+    "https://www.googleapis.com/auth/calendar.events",
+    "https://www.googleapis.com/auth/calendar.addons.execute",
+    "https://www.googleapis.com/auth/script.scriptapp"
+  ],
+  "addOns": {
+    "common": {
+      "name": "Holiday Highlighter",
+      "logoUrl": "https://raw.githubusercontent.com/google/material-design-icons/4.0.0/png/action/event/materialicons/48dp/2x/baseline_event_black_48dp.png",
+      "homepageTrigger": {
+        "runFunction": "onHomepage"
+      }
+    },
+    "calendar": {
+      "homepageTrigger": {
+        "runFunction": "onCalendarHomepage"
+      }
+    }
+  }
+}
